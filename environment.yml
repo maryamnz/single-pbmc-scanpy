@@ -1,0 +1,16 @@
+name: scanpy_env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - scanpy=1.12.3
+  - h5py=3.16.0
+  - hdf5=2.1.0
+  - python-igraph
+  - leidenalg
+  - jupyterlab
+  - pandas
+  - matplotlib
+

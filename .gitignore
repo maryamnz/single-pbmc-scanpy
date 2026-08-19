@@ -1,0 +1,16 @@
+# Conda / Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large AnnData objects
+results/*.h5ad
+data/*.h5ad
+# Logs
+logs/
+
+# OS files
+.DS_Store
+
+# Temporary files
+*.tmp
